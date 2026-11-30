@@ -91,3 +91,5 @@ process.on('SIGTERM', () => {
   web.server.close(() => process.exit(0));
   setTimeout(() => process.exit(0), 3000);
 });
+
+log('running');
